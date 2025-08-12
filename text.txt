@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    header {
+        padding: 50px 20px;
+        animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+        font-size: 3em;
+        text-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+    header p {
+        font-size: 1.5em;
+    }
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    .gallery img {
+        width: 300px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        transition: transform 0.3s;
+        animation: fadeInUp 1.5s ease-in-out;
+    }
+    .gallery img:hover {
+        transform: scale(1.05);
+    }
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        background-color: rgba(0,0,0,0.2);
+        font-size: 1.3em;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        font-size: 20px;
+        color: red;
+        animation: floatUp 5s linear infinite;
+        opacity: 0.7;
+    }
+    @keyframes floatUp {
+        0% { transform: translateY(0) rotate(0deg); opacity: 0.7; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* Fade animations */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="your-music.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <h1>🎉 Happy Birthday My Love ❤️</h1>
+    <p>You are my dream come true 💖</p>
+</header>
+
+<section class="gallery">
+    <img src="631E98C7-3E3F-4375-B785-685B9BD44EC9.jpeg" alt="Her beautiful smile">
+    <img src="4297BC32-345E-46BD-A7B8-D3172851FEB4.jpeg" alt="Us together">
+    <img src="56900399-5939-4E72-9002-430D56688F76.jpeg" alt="Another lovely moment">
+</section>
+
+<footer>
+    💌 Forever Yours, Nishar 💌
+</footer>
+
+<!-- Hearts generator -->
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+    heart.innerHTML = '❤️';
+    document.body.appendChild(heart);
+
+    setTimeout(() => { heart.remove(); }, 5000);
+}
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
